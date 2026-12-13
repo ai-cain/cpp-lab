@@ -4,24 +4,24 @@
 
 **Objective 01 — Diagnóstico seguro e interacción inicial con C/C++ y memoria.**
 
-Status: pendiente de comenzar.
+Status: en progreso.
 
 ## Learned
 
-- Ninguno registrado todavía.
+- Variables, pointers, addresses y dereference operator (`*`).
 
 ## Exercises
 
-- Ninguno resuelto todavía.
+- `01_variables_pointers.cpp`: predijo correctamente `fps = 60` y `speed = 200`; compiló y ejecutó correctamente.
 
 ## Frequent errors
 
-- Se registrarán durante las prácticas.
+- Confundir `main` con `mai` produce un error del linker: `undefined reference to main`.
 
 ## Reinforce
 
-- Variables, tipos, punteros y direcciones de memoria.
+- Diferencia entre un pointer, su valor apuntado y su propia address.
 
 ## Next topic
 
-- Diagnóstico del entorno, seguido de un ejercicio de predicción sobre variables y punteros.
+- Inspeccionar las addresses reales con `&` y mostrarlas con `std::cout`.
