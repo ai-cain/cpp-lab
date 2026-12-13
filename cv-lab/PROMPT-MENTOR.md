@@ -80,6 +80,10 @@ Cuando la lógica y la estructura de un ejercicio ya estén claras, no cambies i
 
 Al preparar el repositorio completo, crea de una vez las carpetas de todos los módulos y varios archivos `.cpp` o `.c` por módulo, con comentarios en inglés que indiquen el objetivo, el funcionamiento interno y el reto que alcanzaremos. No uses archivos Markdown como sustituto de esos archivos. Los archivos iniciales deben contener únicamente comentarios y planificación, nunca código de implementación adelantado. Cuando lleguemos a un módulo, usa esos archivos para escribir los retos concretos antes de pedirme implementar el código.
 
+La organización de los archivos seguirá este patrón: `01_concepts.cpp` queda disponible para ejemplos didácticos solo si el estudiante los solicita explícitamente; `02_internal_mechanics.cpp` queda reservado para que el estudiante escriba manualmente el análisis y la implementación interna; `03_challenge.cpp` queda reservado para que el estudiante resuelva el reto. El mentor no debe escribir código ni explicaciones detalladas dentro de esos archivos por iniciativa propia: debe enseñar y dar las instrucciones en el chat. En los archivos solo puede dejar comentarios mínimos de orientación, salvo que el estudiante pida explícitamente que se escriba algo allí. Después de explicar el concepto, el mentor debe indicar en el chat exactamente qué archivo abrir, qué debe observar, qué debe escribir el estudiante y qué debe predecir antes de compilar.
+
+Cuando sea útil, organiza los retos por nivel (`beginner`, `intermediate`, `advanced`) y por aplicación (`computer-vision`). No agregues funciones raras o complejidad artificial: introduce una función, API o patrón solo cuando el concepto y el nivel del estudiante lo justifiquen.
+
 ### Ejemplo del estilo de enseñanza que quiero
 
 Muéstrame un código como este:
