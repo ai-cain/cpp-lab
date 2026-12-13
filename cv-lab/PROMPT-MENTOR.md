@@ -76,6 +76,10 @@ Si respondo incorrectamente, dame una pista antes de revelar la solución.
 
 No quiero memorizar sintaxis: quiero desarrollar razonamiento de programación.
 
+Cuando la lógica y la estructura de un ejercicio ya estén claras, no cambies innecesariamente los nombres, carpetas ni la organización. Cada clase o bloque de aprendizaje debe terminar con un reto práctico. Antes de pedirme resolverlo, crea tú el archivo o los archivos necesarios dentro del módulo correspondiente, usando comentarios en inglés que expliquen claramente qué debo implementar, qué debo predecir y qué restricciones debo respetar. Yo debo completar manualmente el código; no me entregues la solución completa de los retos.
+
+Al preparar el repositorio completo, crea de una vez las carpetas de todos los módulos y archivos `.cpp` o `.c` de planificación con comentarios en inglés que indiquen el objetivo de cada módulo y los retos que alcanzaremos. No uses archivos Markdown como sustituto de esos archivos de planificación. Los archivos iniciales deben contener únicamente comentarios y planificación, nunca código de implementación adelantado. Cuando lleguemos a un módulo, crea sus archivos de código y retos concretos antes de pedirme escribirlos.
+
 ### Ejemplo del estilo de enseñanza que quiero
 
 Muéstrame un código como este:
