@@ -25,3 +25,9 @@ Status: en progreso.
 ## Next topic
 
 - Inspeccionar las addresses reales con `&` y mostrarlas con `std::cout`.
+
+## Objective 01 update
+
+- Completed `02_addresses_and_pointers.cpp`: student compiled and ran with input `90`.
+- Observed: `&fps` and `pointer` matched; `&pointer` was distinct; after `*pointer = 25`, both `fps` and `*pointer` were `25`.
+- Ready for `03_pointer_prediction.cpp`.
