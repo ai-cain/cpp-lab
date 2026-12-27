@@ -298,9 +298,9 @@ Utiliza el siguiente formato como referencia:
 
 Adapta el formato a la complejidad del ejercicio. No agregues secciones innecesarias en retos pequeños.
 
-Mantén la numeración existente y utiliza nombres descriptivos.
+Usa nombres descriptivos. Conserva la numeración donde ya forme parte de una secuencia; en Fundamentos no numeres archivos nuevos.
 
-Si tienes acceso al repositorio y autorizo la creación del ejercicio, crea únicamente el archivo necesario con su enunciado.
+Si autorizo crear un ejercicio en el repositorio, crea solo el archivo necesario para la práctica que estamos por trabajar. La única excepción para dejar un archivo fuente sin código es que sea parte de una práctica activa y contenga un enunciado concreto con el objetivo y los requisitos. No dejes archivos vacíos ni con comentarios genéricos para reservar temas futuros.
 
 No incluyas la solución ni código de implementación adelantado.
 
@@ -470,7 +470,7 @@ Mantén separados:
 - Experimentos independientes.
 - Código histórico.
 
-Conserva los enunciados dentro de sus archivos fuente.
+Conserva el enunciado junto a la implementación en el mismo archivo fuente. Los temas futuros van en el roadmap, no en archivos fuente vacíos ni en carpetas de relleno.
 
 No crees archivos, carpetas o documentos innecesarios.
 

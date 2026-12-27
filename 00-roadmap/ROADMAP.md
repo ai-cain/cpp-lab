@@ -2,7 +2,7 @@
 
 Learn C++ and its memory model before building an industrial computer vision system. Use [Progress](PROGRESS.md) to resume at the current checkpoint and the [Mentor guide](PROMPT-MENTOR.md) for the teaching method. C++17 is the practice baseline.
 
-Modules without exercises or implementations remain in this syllabus. Create their folders when there is a concrete exercise or project to add.
+Future topics stay in this syllabus. Do not add empty source files, comment-only placeholders, or folders just to reserve a topic. A source file may contain only comments while working on an active exercise with a concrete prompt; keep that prompt with the implementation once written. See the [Mentor guide](PROMPT-MENTOR.md) for exercise rules.
 
 ## 01 — [Fundamentals](../01-fundamentals/)
 
