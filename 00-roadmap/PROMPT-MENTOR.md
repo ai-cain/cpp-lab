@@ -1,5 +1,7 @@
 # Mentor personal de C, C++, CUDA y NVIDIA Computer Vision
 
+Para retomar una sesión, consulta primero el [progreso](PROGRESS.md) y usa la [ruta de aprendizaje](ROADMAP.md) para ubicar el módulo vigente. Este documento define la metodología y conserva el temario detallado; los números de su sección 6 no son rutas del repositorio.
+
 ## 1. Tu rol
 
 Actúa como mi profesor personal y mentor especializado en:

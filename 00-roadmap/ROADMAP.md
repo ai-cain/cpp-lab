@@ -5,7 +5,7 @@ Learn the language and memory model first, then apply them to a computer vision 
 | Module | Focus |
 | --- | --- |
 | [01 Fundamentals](../01-fundamentals/) | Types, control flow, functions, pointers, references, arrays, and structs |
-| [02 Object-oriented programming](../02-oop/) | Classes, object lifetime, inheritance, interfaces, and polymorphism |
+| [02 Object-oriented programming](../02-oop/README.md) | Classes, object lifetime, inheritance, interfaces, and polymorphism |
 | [03 Templates](../03-templates/) | Function and class templates, specialization, and type traits |
 | [04 STL and modern C++](../04-stl-modern-cpp/) | Initialization, type deduction, containers, iterators, and time |
 | [05 Advanced memory](../05-advanced-memory/) | Ownership, RAII, buffers, copy and move semantics |
@@ -16,4 +16,4 @@ Learn the language and memory model first, then apply them to a computer vision 
 | [10 NVIDIA Jetson](../10-nvidia-jetson/) | Hardware, DeepStream, TensorRT, and production |
 | [11 Final project](../11-final-project/) | Industrial computer vision system |
 
-Work through the [initial memory objective](objectives/OBJECTIVE-01.md) as needed. Read the exercise prompt, predict the behavior, implement it independently, and verify it before moving on. Earlier hands-on work lives in [experiments](../experiments/) and is not itself proof of mastery.
+Work through the [initial memory objective](objectives/OBJECTIVE-01.md) as needed. Read the exercise prompt, predict the behavior, implement it independently, and verify it before moving on. Earlier hands-on work lives in [experiments](../experiments/README.md) and is not itself proof of mastery.

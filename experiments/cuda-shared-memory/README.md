@@ -1,5 +1,12 @@
 # CUDA Shared Memory - Jetson AGX
 
+## Índice de ejemplos
+
+- [Ejemplos con memoria compartida](cudaHostAlloc/README.md): [contador básico](cudaHostAlloc/01_counter/README.md) y [contador sincronizado](cudaHostAlloc/02_counter_sync/README.md).
+- Pruebas históricas: [VMM IPC](cuMemExport__obsolete/01_counter/README.md) y [memoria administrada](cudaMallocManaged__obsolete/).
+
+Las secciones siguientes conservan las notas originales. La nota histórica de VMM IPC y el apartado de VMM IPC de este documento registran conclusiones distintas; esta reorganización no las verifica.
+
 ## Metodos que FUNCIONAN
 
 ### 1. cudaHostRegister (recomendado)
