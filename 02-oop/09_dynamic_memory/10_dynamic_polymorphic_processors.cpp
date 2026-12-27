@@ -1,5 +1,5 @@
 /*
-    EJERCICIO 7: POO Y GESTIÓN DE MEMORIA DINÁMICA
+    EJERCICIO 10: POO Y GESTIÓN DE MEMORIA DINÁMICA
 
     1. Clase abstracta IProcesador:
 

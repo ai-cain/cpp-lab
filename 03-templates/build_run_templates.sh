@@ -14,6 +14,6 @@ nvcc -std=c++17 09_policy_filter.cpp     -o 09_policy_filter
 nvcc -std=c++17 10_signal_pipeline.cpp   -o 10_signal_pipeline
 
 
-# Ejemplos prácticos
-nvcc -std=c++17 exercises/01_inventory_templates.cpp           -o 01_inventory_templates
-nvcc -std=c++17 exercises/02_sensor_registry_templates.cpp           -o 02_sensor_registry_templates
+# Template practice
+nvcc -std=c++17 function_templates/01_inventory_templates.cpp           -o 01_inventory_templates
+nvcc -std=c++17 class_templates/02_sensor_registry_templates.cpp           -o 02_sensor_registry_templates

@@ -3,7 +3,7 @@
 ## Current checkpoint
 
 - Module: 02 — Object-oriented programming
-- Exercise: [07 — Dynamic polymorphic processors](../02-oop/exercises/31_dynamic_polymorphic_processors.cpp)
+- Exercise: [10 — Dynamic polymorphic processors](../02-oop/09_dynamic_memory/10_dynamic_polymorphic_processors.cpp)
 - Status: Pending implementation
 - Standard: C++17
 
@@ -14,7 +14,7 @@
 - Constructors and destructors
 - Inheritance and polymorphism
 - Abstract classes and interfaces
-- Multiple and [virtual inheritance](../02-oop/exercises/30_virtual_inheritance.cpp)
+- Multiple and [virtual inheritance](../02-oop/08_multiple_and_virtual_inheritance/09_virtual_inheritance.cpp)
 
 ## Deferred topics
 
@@ -23,6 +23,6 @@
 
 ## Next steps
 
-1. Complete OOP exercise 07 and explain its ownership and lifetime decisions.
+1. Complete OOP exercise 10 and explain its ownership and lifetime decisions.
 2. Define and complete the OOP integration project.
 3. Resume templates with [non-type template parameters](../03-templates/theory/03_non_type_parameters.cpp).

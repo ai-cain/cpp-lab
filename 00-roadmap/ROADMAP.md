@@ -4,11 +4,23 @@ Learn C++ and its memory model before building an industrial computer vision sys
 
 Future topics stay in this syllabus. Do not add empty source files, comment-only placeholders, or folders just to reserve a topic. A source file may contain only comments while working on an active exercise with a concrete prompt; keep that prompt with the implementation once written. See the [Mentor guide](PROMPT-MENTOR.md) for exercise rules.
 
+Store exercise files directly under the topic they practice. Do not create a generic `exercises/` directory to distinguish them from other practice files.
+
 ## 01 — [Fundamentals](../01-fundamentals/)
 
-All practice files in this module are exercises, whether they contain only a prompt or a completed implementation. Keep each exercise directly in the directory for its main topic; do not add an `examples/` or `exercises/` layer. Use descriptive filenames without a sequence number so new practice can be added without renumbering or moving existing exercises.
+All practice files in this module are exercises, whether they contain only a prompt or a completed implementation. Topic folders are numbered in suggested learning order. Keep each exercise directly in the folder for its main topic, even if it also uses another concept. Use descriptive, unnumbered filenames so new exercises do not change the sequence.
 
-**Practice by topic:** [Variables and types](../01-fundamentals/variables-and-types/), [control flow](../01-fundamentals/control-flow/), [functions](../01-fundamentals/functions/), [pointers](../01-fundamentals/pointers/), [references](../01-fundamentals/references/), [arrays](../01-fundamentals/arrays/), [dynamic memory](../01-fundamentals/dynamic-memory/), and [structs](../01-fundamentals/structs/).
+| Topic | Practice folder |
+| --- | --- |
+| 01 — Variables and types | [`01_variables_and_types/`](../01-fundamentals/01_variables_and_types/) |
+| 02 — Conditionals | [`02_conditionals/`](../01-fundamentals/02_conditionals/) |
+| 03 — Loops | [`03_loops/`](../01-fundamentals/03_loops/) |
+| 04 — Functions | [`04_functions/`](../01-fundamentals/04_functions/) |
+| 05 — Pointers | [`05_pointers/`](../01-fundamentals/05_pointers/) |
+| 06 — References | [`06_references/`](../01-fundamentals/06_references/) |
+| 07 — Arrays | [`07_arrays/`](../01-fundamentals/07_arrays/) |
+| 08 — Dynamic memory | [`08_dynamic_memory/`](../01-fundamentals/08_dynamic_memory/) |
+| 09 — Structs | [`09_structs/`](../01-fundamentals/09_structs/) |
 
 - Program structure, `main`, scope, variables, constants, types, conversions, and operators; signedness, floating-point, binary and hexadecimal notation, and bitwise operations.
 - Conditionals, loops, functions, and passing arguments by value, pointer, or reference.

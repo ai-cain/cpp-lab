@@ -1,5 +1,5 @@
 /*
-    EJERCICIO 6: HERENCIA MÚLTIPLE AVANZADA
+    EJERCICIO 09: HERENCIA MÚLTIPLE AVANZADA
 
     1. Clase abstracta IDispositivo:
 
