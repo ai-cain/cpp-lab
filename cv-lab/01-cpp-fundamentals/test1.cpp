@@ -42,7 +42,7 @@ bool input_num(int* num) {
     return true;
 }
 
-int sumar(int a, int b) {
+int sum(int a, int b) {
     return a + b;
 }
 
@@ -61,12 +61,11 @@ int main() {
         return 1;
     }
 
-    int suma = sumar(num1, num2);
+    int suma = sum(num1, num2);
 
     std::cout << "Sum is: " << suma << "\n";
 
-    int* resultado = &suma;
-    duplicar(resultado);
+    duplicar(&suma);
 
     std::cout << "Duplicate is: " << suma << "\n";
 

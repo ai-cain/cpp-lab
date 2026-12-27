@@ -90,7 +90,7 @@ public:
   void mostrar() {
     for (int y = 0; y < alto; y++) {
       for (int x = 0; x < ancho; x++) {
-        std::cout <<static_cast<int>( datos[y * ancho + x]) << " ";
+        std::cout << static_cast<int>(datos[y * ancho + x]) << " ";
       }
       std::cout << "\n";
     }
