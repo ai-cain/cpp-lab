@@ -24,5 +24,5 @@
 ## Next steps
 
 1. Complete OOP exercise 07 and explain its ownership and lifetime decisions.
-2. Complete the [OOP integration project](../02-oop/final-project/03_detection_model.cpp).
+2. Define and complete the OOP integration project.
 3. Resume templates with [non-type template parameters](../03-templates/theory/03_non_type_parameters.cpp).

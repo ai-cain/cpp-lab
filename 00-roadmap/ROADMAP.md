@@ -2,7 +2,13 @@
 
 Learn C++ and its memory model before building an industrial computer vision system. Use [Progress](PROGRESS.md) to resume at the current checkpoint and the [Mentor guide](PROMPT-MENTOR.md) for the teaching method. C++17 is the practice baseline.
 
+Modules without exercises or implementations remain in this syllabus. Create their folders when there is a concrete exercise or project to add.
+
 ## 01 — [Fundamentals](../01-fundamentals/)
+
+All practice files in this module are exercises, whether they contain only a prompt or a completed implementation. Keep each exercise directly in the directory for its main topic; do not add an `examples/` or `exercises/` layer. Use descriptive filenames without a sequence number so new practice can be added without renumbering or moving existing exercises.
+
+**Practice by topic:** [Variables and types](../01-fundamentals/variables-and-types/), [control flow](../01-fundamentals/control-flow/), [functions](../01-fundamentals/functions/), [pointers](../01-fundamentals/pointers/), [references](../01-fundamentals/references/), [arrays](../01-fundamentals/arrays/), [dynamic memory](../01-fundamentals/dynamic-memory/), and [structs](../01-fundamentals/structs/).
 
 - Program structure, `main`, scope, variables, constants, types, conversions, and operators; signedness, floating-point, binary and hexadecimal notation, and bitwise operations.
 - Conditionals, loops, functions, and passing arguments by value, pointer, or reference.
@@ -40,7 +46,7 @@ Learn C++ and its memory model before building an industrial computer vision sys
 - RAII, `std::unique_ptr`, `std::shared_ptr`, `std::weak_ptr`, and choosing owning versus non-owning representations for buffers.
 - Diagnose leaks, dangling pointers, use-after-free, out-of-bounds accesses, and undefined behavior. Compare AoS and SoA layouts.
 
-## 06 — [Software architecture](../06-software-architecture/)
+## 06 — Software architecture
 
 - Headers and implementation files, the preprocessor, translation units, compilation, object files, linking, and static and shared libraries.
 - GCC and Clang, Make, CMake, Ninja, and `pkg-config`; Debug and Release builds and compiler flags.
@@ -49,7 +55,7 @@ Learn C++ and its memory model before building an industrial computer vision sys
 - Error handling, configuration, serialization, persistence, and distribution. Add Git workflows, CI/CD, and practical software security fundamentals.
 - Debug with GDB, warnings, AddressSanitizer, UndefinedBehaviorSanitizer, and Valgrind where appropriate.
 
-## 07 — [Concurrency and performance](../07-concurrency-performance/)
+## 07 — Concurrency and performance
 
 - Linux processes, threads, system calls, file descriptors, `mmap`, shared memory, and IPC.
 - Mutexes, semaphores, atomics, races, and deadlocks; producer–consumer queues, ring buffers, thread pools, and backpressure.
@@ -58,14 +64,14 @@ Learn C++ and its memory model before building an industrial computer vision sys
 - Profiling and benchmarking: execution time, throughput, P50/P95/P99 latency, CPU and memory use, bandwidth, and cache misses. Compare under equivalent conditions and report limitations.
 - Practice: simulate frame producers and consumers; measure throughput, tail latency, and dropped frames.
 
-## 08 — [Computer vision](../08-computer-vision/)
+## 08 — Computer vision
 
 - Frame buffers, channels, resolution, stride and pitch, packed and planar storage, RGB/BGR/RGBA, grayscale, YUV/NV12, and NCHW/NHWC layouts.
 - Implement grayscale, normalization, histogram, thresholding, convolution, resize, cropping, interpolation, color conversion, and basic geometric transforms. Compare with OpenCV, SIMD, CUDA, or NVIDIA VPI as appropriate.
 - GStreamer in C, then C++: elements, pads, caps negotiation, buffers, reference counting, timestamps, the bus, queues, probes, `appsrc`, and `appsink`.
 - RTSP/RTP, H.264/H.265, encoding and decoding, buffer pools, and basic pipeline troubleshooting.
 
-## 09 — [CUDA C++](../09-cuda/)
+## 09 — CUDA C++
 
 - Host and device, runtime and driver APIs, NVCC, warps, threads, blocks, grids, streaming multiprocessors, and SIMT.
 - Write and debug original kernels for image or buffer operations: compute indices, check bounds, detect errors, and validate against CPU reference results.
@@ -73,7 +79,7 @@ Learn C++ and its memory model before building an industrial computer vision sys
 - Streams, events, asynchronous execution, CUDA Graphs, Nsight Systems, and Nsight Compute.
 - Measure transfer, synchronization, kernel launch, and memory access costs. Track GPU memory and utilization rather than assuming a speedup.
 
-## 10 — [NVIDIA Jetson](../10-nvidia-jetson/)
+## 10 — NVIDIA Jetson
 
 - Jetson AGX Orin architecture, ARM64, DMA and memory bandwidth; CPU, GPU, CUDA Cores, Tensor Cores, DLA, VIC, NVDEC, NVENC, PVA, OFA, and ISP. Identify shared resources, limits, and hardware support.
 - DeepStream: NVMM, surfaces and metadata, source batching, primary and secondary inference, preprocessing, tracking, custom parsers and plugins, and multicamera pipelines.
@@ -83,7 +89,7 @@ Learn C++ and its memory model before building an industrial computer vision sys
 - Production deployment: hardware placement, reliability, observability, model accuracy, latency and throughput, and integration on the target.
 - Measure FPS, frame drops, copies, accelerator utilization, temperature, power, and inference accuracy (such as mAP where applicable).
 
-## 11 — [Final project](../11-final-project/)
+## 11 — Final project
 
 Build an industrial multicamera computer vision engine. Combine RTSP capture, bounded buffering, model inference and tracking, and event recording. Add reconnection, logging, health checks, metrics, and regression tests. Validate model outputs, benchmark the system on Jetson, and document tradeoffs and failure behavior.
 
