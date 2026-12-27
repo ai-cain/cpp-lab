@@ -1,5 +1,6 @@
 // CONTEXT: a variable has a value and an address in memory.
-// Example only: the address 0x1000 is illustrative, not a real guaranteed address.
+// Example only: the address 0x1000 is illustrative, not a real guaranteed
+// address.
 //
 // Variable   Address   Value
 // fps        0x1000    30
@@ -19,29 +20,29 @@
 // value of fps, &fps, pointer, &pointer, and *pointer using std::endl.
 // Before compiling, predict every output and explain why the addresses differ.
 
-
 #include <iostream>
 
 int main() {
-    int fps;
+  int fps;
 
-    std::cout << "input fps value: ";
-    if (!(std::cin >> fps)) {
-        std::cout << "error" << std::endl;
-        return 1;
-    }
+  std::cout << "input fps value: ";
+  if (!(std::cin >> fps)) {
+    std::cout << "error" << std::endl;
+    return 1;
+  }
 
-    int *pointer = &fps;
+  int *pointer = &fps;
 
-    std::cout << "value fps initial: " << fps << std::endl;
-    std::cout << "fps address (&fps): " << &fps << std::endl;
-    std::cout << "pointer: " << pointer << std::endl;
-    std::cout << "address of pointer (&pointer): " << &pointer << std::endl;
-    std::cout << "*pointer: " << *pointer << std::endl;
+  std::cout << "value fps initial: " << fps << std::endl;
+  std::cout << "fps address (&fps): " << &fps << std::endl;
+  std::cout << "pointer: " << pointer << std::endl;
+  std::cout << "address of pointer (&pointer): " << &pointer << std::endl;
+  std::cout << "*pointer: " << *pointer << std::endl;
 
-    *pointer = 25;
+  *pointer = 25;
 
-    std::cout << "fps modificado por pointer: " << fps << " | *pointer: " << *pointer << std::endl;
+  std::cout << "fps modificado por pointer: " << fps
+            << " | *pointer: " << *pointer << std::endl;
 
-    return 0;
+  return 0;
 }

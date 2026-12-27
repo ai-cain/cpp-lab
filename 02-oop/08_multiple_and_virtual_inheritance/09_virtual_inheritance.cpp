@@ -131,20 +131,20 @@ public:
 };
 
 int main() {
-    CamaraIP cam(100);
+  CamaraIP cam(100);
 
-    ICaptura* cap = &cam;
-    IGrabacion* gr = &cam;
-    IDispositivo* dis = &cam;
+  ICaptura *cap = &cam;
+  IGrabacion *gr = &cam;
+  IDispositivo *dis = &cam;
 
-    cap->capturar();
-    gr->grabar();
-    dis->mostrar();
-    cam.reiniciar();
+  cap->capturar();
+  gr->grabar();
+  dis->mostrar();
+  cam.reiniciar();
 
-    IDispositivo* fromCapture = cap;
-    IDispositivo* fromRecording = gr;
+  IDispositivo *fromCapture = cap;
+  IDispositivo *fromRecording = gr;
 
-    std::cout << std::boolalpha << (fromCapture == fromRecording) << '\n';
-    return EXIT_SUCCESS;
+  std::cout << std::boolalpha << (fromCapture == fromRecording) << '\n';
+  return EXIT_SUCCESS;
 }

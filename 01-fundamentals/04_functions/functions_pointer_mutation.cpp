@@ -28,46 +28,41 @@ Requisitos:
 - Escribir todo el programa desde cero.
 */
 
-
 #include <iostream>
 
-bool input_num(int* num) {
-    std::cout << "Input number: ";
+bool input_num(int *num) {
+  std::cout << "Input number: ";
 
-    if (!(std::cin >> *num)) {
-        std::cout << "Input invalid\n";
-        return false;
-    }
+  if (!(std::cin >> *num)) {
+    std::cout << "Input invalid\n";
+    return false;
+  }
 
-    return true;
+  return true;
 }
 
-int sum(int a, int b) {
-    return a + b;
-}
+int sum(int a, int b) { return a + b; }
 
-void duplicar(int* a) {
-    *a = 2 * (*a);
-}
+void duplicar(int *a) { *a = 2 * (*a); }
 
 int main() {
-    int num1, num2;
+  int num1, num2;
 
-    if (!input_num(&num1)) {
-        return 1;
-    }
+  if (!input_num(&num1)) {
+    return 1;
+  }
 
-    if (!input_num(&num2)) {
-        return 1;
-    }
+  if (!input_num(&num2)) {
+    return 1;
+  }
 
-    int suma = sum(num1, num2);
+  int suma = sum(num1, num2);
 
-    std::cout << "Sum is: " << suma << "\n";
+  std::cout << "Sum is: " << suma << "\n";
 
-    duplicar(&suma);
+  duplicar(&suma);
 
-    std::cout << "Duplicate is: " << suma << "\n";
+  std::cout << "Duplicate is: " << suma << "\n";
 
-    return 0;
+  return 0;
 }

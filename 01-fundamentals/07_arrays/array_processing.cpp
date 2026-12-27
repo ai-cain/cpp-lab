@@ -17,58 +17,57 @@ Restricciones:
 - No utilizar datos[i].
 */
 
-
 #include <iostream>
 #include <limits>
 
-void mostrar(const int *datos, int n){
+void mostrar(const int *datos, int n) {
 
-    for(int i=0; i<n; i++){
-        std::cout << "  Valor " << i + 1 << ": " << *datos << std::endl;
-    datos ++;
-    }
+  for (int i = 0; i < n; i++) {
+    std::cout << "  Valor " << i + 1 << ": " << *datos << std::endl;
+    datos++;
+  }
 }
 
-void procesar(int* datos, int n) {
-    for (int i = 0; i < n; ++i, ++datos) {
-        if (*datos < 0) {
-            *datos = 0;
-        } else if (*datos % 2 == 0) {
-            *datos *= 2;
-        }
+void procesar(int *datos, int n) {
+  for (int i = 0; i < n; ++i, ++datos) {
+    if (*datos < 0) {
+      *datos = 0;
+    } else if (*datos % 2 == 0) {
+      *datos *= 2;
     }
+  }
 }
 
-int main(){
+int main() {
 
-     int array[5];
+  int array[5];
 
-     std::cout << "Ingrese cinco números enteros:" << std::endl;
+  std::cout << "Ingrese cinco números enteros:" << std::endl;
 
-     for(int i=0; i<5 ; i++){
-         std::cout << "Número " << i + 1 << " de 5: " ;
-        while(true){
+  for (int i = 0; i < 5; i++) {
+    std::cout << "Número " << i + 1 << " de 5: ";
+    while (true) {
 
-            if (!(std::cin >> *(array + i))) {
-                if (std::cin.eof() || std::cin.bad()) {
-                    return 1;
-                }
-                std::cin.clear();
-                std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
-                std::cout<< "Entrada inválida. Intente de nuevo: ";
-                continue;
-            }
-            break;
+      if (!(std::cin >> *(array + i))) {
+        if (std::cin.eof() || std::cin.bad()) {
+          return 1;
         }
-     }
+        std::cin.clear();
+        std::cin.ignore(std::numeric_limits<std::streamsize>::max(), '\n');
+        std::cout << "Entrada inválida. Intente de nuevo: ";
+        continue;
+      }
+      break;
+    }
+  }
 
-     std::cout << std::endl << "Arreglo original:" << std::endl;
-     mostrar(array, 5);
+  std::cout << std::endl << "Arreglo original:" << std::endl;
+  mostrar(array, 5);
 
-     procesar(array,5);
+  procesar(array, 5);
 
-     std::cout << std::endl << "Arreglo modificado:" << std::endl;
-     mostrar(array, 5);
+  std::cout << std::endl << "Arreglo modificado:" << std::endl;
+  mostrar(array, 5);
 
-    return 0;
+  return 0;
 }
