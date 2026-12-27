@@ -16,45 +16,41 @@ Requisitos:
 #include <iostream>
 #include <ostream>
 
-bool is_even(int num){
-    return num % 2 == 0;
-}
+bool is_even(int num) { return num % 2 == 0; }
 
-int main(){
+int main() {
 
-    int num;
+  int num;
 
-    std::cout<< "input the number:";
+  std::cout << "input the number:";
 
-    if (!(std::cin>> num)){
-        std::cout<<  " number no valid";
-        return -1;
+  if (!(std::cin >> num)) {
+    std::cout << " number no valid";
+    return -1;
+  }
+
+  if (num <= 0) {
+    return -1;
+  }
+
+  int n_par = 0;
+  int n_impar = 0;
+
+  int s_par = 0;
+
+  for (int i = 1; i <= num; i++) {
+    if (is_even(i)) {
+      n_par++;
+      s_par += i;
+    } else {
+      n_impar++;
     }
+  }
 
-    if (num <= 0){
-        return -1;
-    }
+  std::cout << " cantidad de num par:" << n_par << std::endl;
+  std::cout << "cantidad de num impar:" << n_impar << std::endl;
 
-    int n_par =0;
-    int n_impar =0;
+  std::cout << "la suma total de pares es:" << s_par << std::endl;
 
-    int s_par = 0;
-
-
-    for(int i=1; i<=num; i++){
-        if (is_even(i)){
-            n_par++;
-            s_par+=i;
-        }
-        else{
-            n_impar++;
-        }
-    }
-
-    std::cout<< " cantidad de num par:" <<n_par<<std::endl;
-    std::cout <<"cantidad de num impar:" << n_impar << std::endl;
-
-    std::cout << "la suma total de pares es:" << s_par << std::endl;
-
-    return 0;
+  return 0;
 }
