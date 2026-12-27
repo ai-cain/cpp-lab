@@ -29,6 +29,9 @@ Learn C++ and its memory model before building an industrial computer vision sys
 - Uniform initialization, `auto`, range-based loops, lambdas, and scoped enums.
 - Strings, arrays, vectors, associative containers, iterators, and invalidation.
 - Standard algorithms, predicates, and `std::chrono` for durations, clocks, and timing.
+- Search, sorting, recursion, time and space complexity, and Big O.
+- Implement and compare linked lists, stacks, queues, hash tables, trees, heaps, and graphs; choose STL alternatives based on workload and tradeoffs.
+- Compare C++20 and C++23 features with their C++17 alternatives when useful; identify compiler and library requirements.
 
 ## 05 — [Advanced memory](../05-advanced-memory/)
 
@@ -42,6 +45,8 @@ Learn C++ and its memory model before building an industrial computer vision sys
 - Headers and implementation files, the preprocessor, translation units, compilation, object files, linking, and static and shared libraries.
 - GCC and Clang, Make, CMake, Ninja, and `pkg-config`; Debug and Release builds and compiler flags.
 - Separate modules by responsibility; verify contracts with unit and integration tests.
+- Interface and API design, composition, SOLID, and design patterns introduced through concrete problems. Compare simplicity, maintainability, extensibility, portability, security, and performance.
+- Error handling, configuration, serialization, persistence, and distribution. Add Git workflows, CI/CD, and practical software security fundamentals.
 - Debug with GDB, warnings, AddressSanitizer, UndefinedBehaviorSanitizer, and Valgrind where appropriate.
 
 ## 07 — [Concurrency and performance](../07-concurrency-performance/)
@@ -49,28 +54,34 @@ Learn C++ and its memory model before building an industrial computer vision sys
 - Linux processes, threads, system calls, file descriptors, `mmap`, shared memory, and IPC.
 - Mutexes, semaphores, atomics, races, and deadlocks; producer–consumer queues, ring buffers, thread pools, and backpressure.
 - CPU caches, virtual memory, SIMD, memory bandwidth, blocking versus non-blocking behavior, and latency versus throughput.
+- Networking: sockets, TCP and UDP, client–server communication, message framing, and blocking versus non-blocking I/O.
+- Profiling and benchmarking: execution time, throughput, P50/P95/P99 latency, CPU and memory use, bandwidth, and cache misses. Compare under equivalent conditions and report limitations.
 - Practice: simulate frame producers and consumers; measure throughput, tail latency, and dropped frames.
 
 ## 08 — [Computer vision](../08-computer-vision/)
 
 - Frame buffers, channels, resolution, stride and pitch, packed and planar storage, RGB/BGR/RGBA, grayscale, YUV/NV12, and NCHW/NHWC layouts.
-- Implement histogram, thresholding, convolution, resize, cropping, interpolation, color conversion, and basic geometric transforms before comparing with OpenCV.
+- Implement grayscale, normalization, histogram, thresholding, convolution, resize, cropping, interpolation, color conversion, and basic geometric transforms. Compare with OpenCV, SIMD, CUDA, or NVIDIA VPI as appropriate.
 - GStreamer in C, then C++: elements, pads, caps negotiation, buffers, reference counting, timestamps, the bus, queues, probes, `appsrc`, and `appsink`.
 - RTSP/RTP, H.264/H.265, encoding and decoding, buffer pools, and basic pipeline troubleshooting.
 
 ## 09 — [CUDA C++](../09-cuda/)
 
 - Host and device, runtime and driver APIs, NVCC, warps, threads, blocks, grids, streaming multiprocessors, and SIMT.
-- Write, debug, and benchmark original kernels against CPU references. Use image or buffer operations as practical exercises.
+- Write and debug original kernels for image or buffer operations: compute indices, check bounds, detect errors, and validate against CPU reference results.
 - Global, shared, constant, pinned, and unified memory; transfers, zero-copy, coalescing, bank conflicts, divergence, and occupancy.
 - Streams, events, asynchronous execution, CUDA Graphs, Nsight Systems, and Nsight Compute.
+- Measure transfer, synchronization, kernel launch, and memory access costs. Track GPU memory and utilization rather than assuming a speedup.
 
 ## 10 — [NVIDIA Jetson](../10-nvidia-jetson/)
 
-- Jetson AGX Orin architecture, ARM64, DMA and memory bandwidth; CPU, GPU, Tensor Cores, DLA, VIC, NVDEC/NVENC, and other media or vision engines.
+- Jetson AGX Orin architecture, ARM64, DMA and memory bandwidth; CPU, GPU, CUDA Cores, Tensor Cores, DLA, VIC, NVDEC, NVENC, PVA, OFA, and ISP. Identify shared resources, limits, and hardware support.
 - DeepStream: NVMM, surfaces and metadata, source batching, primary and secondary inference, preprocessing, tracking, custom parsers and plugins, and multicamera pipelines.
-- TensorRT: export and validate ONNX, identify unsupported operators, build and deploy engines, configure dynamic shapes and profiles, and compare precision modes and calibration with reference outputs.
+- Distinguish GStreamer, DeepStream, CUDA, TensorRT, V4L2, NVIDIA VPI, and Jetson hardware. Trace data formats and buffer ownership through the pipeline.
+- TensorRT: export and validate ONNX, identify unsupported operators, and build engines. Study dynamic shapes, optimization profiles, batching, FP32/FP16/INT8, quantization, calibration, pre- and postprocessing, and custom plugins.
+- Validate outputs and accuracy against the original model before benchmarking. Practice integration with C++, CUDA, or DeepStream and deployment on Jetson using models such as YOLO, RF-DETR, RT-DETR, D-FINE, RTMPose, and ResNet.
 - Production deployment: hardware placement, reliability, observability, model accuracy, latency and throughput, and integration on the target.
+- Measure FPS, frame drops, copies, accelerator utilization, temperature, power, and inference accuracy (such as mAP where applicable).
 
 ## 11 — [Final project](../11-final-project/)
 
