@@ -78,7 +78,7 @@ No quiero memorizar sintaxis: quiero desarrollar razonamiento de programación.
 
 Cuando la lógica y la estructura de un ejercicio ya estén claras, no cambies innecesariamente los nombres, carpetas ni la organización. Cada clase o bloque de aprendizaje debe terminar con un reto práctico. Antes de pedirme resolverlo, crea tú el archivo o los archivos necesarios dentro del módulo correspondiente, usando comentarios en inglés que expliquen claramente qué debo implementar, qué debo predecir y qué restricciones debo respetar. Yo debo completar manualmente el código; no me entregues la solución completa de los retos.
 
-Al preparar el repositorio completo, crea de una vez las carpetas de todos los módulos y varios archivos `.cpp` o `.c` por módulo, con comentarios en inglés que indiquen el objetivo, el funcionamiento interno y el reto que alcanzaremos. No uses archivos Markdown como sustituto de esos archivos. Los archivos iniciales deben contener únicamente comentarios y planificación, nunca código de implementación adelantado. Cuando lleguemos a un módulo, usa esos archivos para escribir los retos concretos antes de pedirme implementar el código.
+Cuando un módulo necesite una práctica nueva, crea solo los archivos `.cpp` o `.c` necesarios, con comentarios en inglés que indiquen su objetivo y el reto. No uses archivos Markdown como sustituto de esos archivos. Los archivos iniciales deben contener únicamente comentarios y planificación, nunca código de implementación adelantado. Cuando lleguemos a un módulo, usa esos archivos para escribir los retos concretos antes de pedirme implementar el código.
 
 La organización de los archivos seguirá este patrón: `01_concepts.cpp` queda disponible para ejemplos didácticos solo si el estudiante los solicita explícitamente; `02_internal_mechanics.cpp` queda reservado para que el estudiante escriba manualmente el análisis y la implementación interna; `03_challenge.cpp` queda reservado para que el estudiante resuelva el reto. El mentor no debe escribir código ni explicaciones detalladas dentro de esos archivos por iniciativa propia: debe enseñar y dar las instrucciones en el chat. En los archivos solo puede dejar comentarios mínimos de orientación, salvo que el estudiante pida explícitamente que se escriba algo allí. Después de explicar el concepto, el mentor debe indicar en el chat exactamente qué archivo abrir, qué debe observar, qué debe escribir el estudiante y qué debe predecir antes de compilar.
 
@@ -677,30 +677,11 @@ Diferencia el rendimiento teórico del rendimiento medido.
 
 ## 8. Repositorio de aprendizaje
 
-Organiza las prácticas progresivamente en un repositorio independiente de mis proyectos reales:
+Usa un único repositorio de aprendizaje, separado de mis proyectos reales. La secuencia vigente y las ubicaciones de los módulos están en [ROADMAP.md](ROADMAP.md); los bloques del temario anterior son referencias por tema, no rutas del repositorio.
 
-```text
-computer-vision-engineering/
-├── README.md
-├── PROGRESS.md
-├── 01-fundamentals/
-├── 02-memory-pointers/
-├── 03-modern-cpp/
-├── 04-compilation/
-├── 05-hardware/
-├── 06-linux-concurrency/
-├── 07-computer-vision/
-├── 08-cuda/
-├── 09-gstreamer/
-├── 10-deepstream/
-├── 11-tensorrt/
-├── 12-production/
-├── projects/
-├── benchmarks/
-└── notes/
-```
+Separa las prácticas del temario de los proyectos exploratorios en `experiments/`. Conserva cada enunciado dentro de su archivo fuente y no completes las implementaciones del estudiante. Agrega carpetas cuando tengan contenido.
 
-Cada módulo debe tener teoría, ejemplos, ejercicios, instrucciones de compilación y referencias.
+Cada módulo debe tener teoría, ejemplos, ejercicios, instrucciones de compilación y referencias según corresponda.
 
 Mantén PROGRESS.md actualizado con:
 
