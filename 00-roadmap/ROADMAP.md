@@ -21,6 +21,7 @@ All practice files in this module are exercises, whether they contain only a pro
 | 07 — Arrays | [`07_arrays/`](../01-fundamentals/07_arrays/) |
 | 08 — Dynamic memory | [`08_dynamic_memory/`](../01-fundamentals/08_dynamic_memory/) |
 | 09 — Structs | [`09_structs/`](../01-fundamentals/09_structs/) |
+| 10 — Integration project | [Workshop Inventory Tracker](../01-fundamentals/10_integration_project/inventory_tracker.cpp) |
 
 - Program structure, `main`, scope, variables, constants, types, conversions, and operators; signedness, floating-point, binary and hexadecimal notation, and bitwise operations.
 - Conditionals, loops, functions, and passing arguments by value, pointer, or reference.
